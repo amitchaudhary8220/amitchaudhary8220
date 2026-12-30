@@ -13,7 +13,7 @@
 
 ### 🧠 About Me
 - 💼 **Gen AI & Backend Engineer (SDE 2) at Jarvis Technology & Strategy Consulting**, Noida
-- ⚙️ 3+ years building backends with **Node.js, TypeScript, MongoDB, PostgreSQL, Redis and BullMQ**, serving **50M+ submissions a year from 1M+ users**
+- ⚙️ 3+ years building backends with **Node.js, TypeScript, MongoDB, PostgreSQL, Redis and BullMQ**, serving **100M+ submissions from 1M+ users**
 - 🤖 Building **LLM agents with tool calling, RAG pipelines and voice agents**, including an LLM Jira assistant at work (OpenAI Agents SDK, ~20 tools)
 - 🌱 Currently learning **Transformers and PyTorch to train and fine-tune models** (Hugging Face, Karpathy's nn-zero-to-hero)
 - 🧩 Solved **600+ LeetCode problems** · **MongoDB Certified Associate Developer**
